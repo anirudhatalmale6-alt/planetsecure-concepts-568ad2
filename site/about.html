@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=1">
+<link rel="icon" href="../media/logo.png">
+<title>About | Planet Secure (Concept)</title>
+</head>
+<body data-page="about">
+<section class="page-hero" style="background-image:url(../media/crew.webp)"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> / About</div>
+  <span class="eyebrow">Family owned &amp; operated since ’09</span>
+  <h1 style="margin-top:12px">Built around your needs. Powered by precision.</h1>
+  <p>Planet Secure is a full-service technology integration company serving homes and businesses across Northwest Florida. We design and install security, smart home, entertainment and networking systems, all tailored to the way you live and work.</p>
+</div></section>
+<section class="s"><div class="wrap">
+  <div class="s-head rv"><div><span class="eyebrow">Our mission</span><h2>Secure what matters. Live smarter. Waste less.</h2></div></div>
+  <div class="lime-steps" id="mission"></div>
+  <p class="lead rv" style="margin-top:30px;text-align:center;font-size:1.25rem;color:var(--ink)">Whether we're helping a family feel safer or a business run smoother, our goal is the same: <b>more peace of mind, less worry.</b></p>
+</div></section>
+<section class="s" id="process" style="background:#fff"><div class="wrap">
+  <div class="s-head rv"><div><span class="eyebrow">Our process</span><h2>Clear steps. Expert results.</h2></div><p class="lead">Every project follows the same proven path, so you always know what comes next.</p></div>
+  <div class="steps" id="steps"></div>
+</div></section>
+<section class="s" id="team"><div class="wrap">
+  <div class="demo rv" style="min-height:440px">
+    <div class="demo-view"><img src="../media/consult.webp" alt="Planet Secure technician reviewing a plan with a homeowner"></div>
+    <div class="demo-ui"><span class="eyebrow" style="color:#a8e38d">Our team</span><h3>One local team, start to finish.</h3><p>The people who walk your property are the same people who design, install and support it. Questions go to people you can meet, not a call center three states away.</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"><a class="btn" href="contact.html#form">Meet us for a consultation</a><a class="btn glass" href="projects.html">See our projects</a></div></div>
+  </div>
+</div></section>
+<section class="s" style="padding-top:0"><div class="wrap"><div class="band rv" style="background-image:url(../media/tv.webp)"><span class="eyebrow" style="color:#a8e38d">Showroom</span><h2 style="margin-top:12px">See it. Hear it. Experience it.</h2><p>Technology is easier to choose when you can try it first. Stop by our Santa Rosa Beach showroom and see our systems working in a real space.</p><div class="ctas"><a class="btn" href="contact.html">Plan your visit</a></div></div></div></section>
+<script src="../shared/data.js?v=1"></script>
+<script>
+document.getElementById('mission').innerHTML = PS.about.mission.map(([h,t],i)=>'<div class="rv"><b>'+(i+1)+'</b><h4>'+h+'</h4><p>'+t+'</p></div>').join('');
+document.getElementById('steps').innerHTML = PS.about.process.map(([h,items],i)=>'<div class="step rv"><b>STEP 0'+(i+1)+'</b><h4>'+h+'</h4><ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('');
+</script>
+<script src="site.js?v=1"></script>
+</body>
+</html>

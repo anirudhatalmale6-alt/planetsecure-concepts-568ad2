@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=1">
+<link rel="icon" href="../media/logo.png">
+<title>LimeGuard by Planet Secure (Concept)</title>
+</head>
+<body data-page="limeguard">
+<section class="page-hero lime-hero" style="background-image:url(../media/gate.webp)"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> / LimeGuard</div>
+  <span class="eyebrow">LimeGuard by Planet Secure</span>
+  <h1 style="margin-top:12px">Most jobsite cameras tell you what happened. <em>LimeGuard does something about it.</em></h1>
+  <p>Live overnight monitoring · Around the clock on weekends · Solar powered, no hookups</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px"><a class="btn" href="contact.html#form" style="background:#cdf01a;color:#0c1a12">Request a free site walk</a><a class="btn glass" href="tel:8502786226">Call 850.278.6226</a></div>
+</div></section>
+<section class="s"><div class="wrap">
+  <div class="s-head rv"><div><span class="eyebrow">How it works</span><h2>Someone's still watching when your crew clocks out.</h2></div><p class="lead">When LimeGuard spots activity after hours, a live monitor checks the cameras right away and speaks up on site, before your materials leave the lot.</p></div>
+  <div class="lime-steps" id="lsteps"></div>
+</div></section>
+<section class="s" style="background:#fff"><div class="wrap">
+  <div class="s-head rv"><div><span class="eyebrow">Coverage</span><h2>On watch when your site is empty.</h2></div></div>
+  <div class="week rv" id="week"></div>
+</div></section>
+<section class="s"><div class="wrap">
+  <div class="s-head rv"><div><span class="eyebrow">Why LimeGuard</span><h2>Built for the way jobsites actually work.</h2></div></div>
+  <div class="cards" id="why"></div>
+</div></section>
+<script src="../shared/data.js?v=1"></script>
+<script>
+const L=PS.limeguard;
+document.getElementById('lsteps').innerHTML=L.steps.map(([h,t],i)=>'<div class="rv"><b>'+(i+1)+'</b><h4>'+h+'</h4><p>'+t+'</p></div>').join('');
+document.getElementById('why').innerHTML=L.why.map(([h,t])=>'<div class="scard rv"><div class="bd"><h3>'+h+'</h3><p>'+t+'</p></div></div>').join('');
+const wk=[['Mon',50,'12 hrs overnight'],['Tue',50,'12 hrs overnight'],['Wed',50,'12 hrs overnight'],['Thu',50,'12 hrs overnight'],['Fri',30,'From evening'],['Sat',100,'24 hours'],['Sun',100,'24 hours']];
+document.getElementById('week').innerHTML=wk.map(([d,h,t])=>'<div><b>'+d+'</b><div class="bar"><i style="height:'+h+'%"></i></div><small>'+t+'</small></div>').join('');
+</script>
+<script src="site.js?v=1"></script>
+</body>
+</html>

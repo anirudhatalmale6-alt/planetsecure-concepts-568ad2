@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Planet Secure | Scroll Experience (Concept)</title>
+<meta name="description" content="Concept preview: a scroll-driven story of Planet Secure's smart home and business technology on the Emerald Coast.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="film.css?v=1">
+<link rel="icon" href="../media/logo.png">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#" data-go="hero" aria-label="Planet Secure home"><img src="../media/logo.png" alt="Planet Secure"></a>
+  <nav class="menu" aria-label="Main">
+    <div class="dd"><button class="dd-btn" aria-expanded="false">Residential <i></i></button><div class="dd-panel" data-group="home"></div></div>
+    <div class="dd"><button class="dd-btn" aria-expanded="false">Commercial <i></i></button><div class="dd-panel" data-group="business"></div></div>
+    <div class="dd"><button class="dd-btn" aria-expanded="false">Learn more <i></i></button>
+      <div class="dd-panel dd-small">
+        <button data-drawer="about">About us</button>
+        <button data-drawer="projects">Projects</button>
+        <button data-drawer="limeguard">LimeGuard</button>
+        <button data-drawer="showroom">Showroom</button>
+        <a href="https://g.page/r/CdZfs0IuhKEgEAI/review" target="_blank" rel="noopener">Leave a review</a>
+      </div>
+    </div>
+    <button class="link" data-drawer="showroom">Contact</button>
+  </nav>
+  <div class="nav-right">
+    <a class="call" href="tel:8502786226"><span>850.278.6226</span></a>
+    <button class="btn btn-sm" data-drawer="consult">Free Consultation</button>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-inner"></div>
+</div>
+
+<main>
+  <section class="film" id="film">
+    <div class="stage" id="stage">
+
+      <!-- 0. hero -->
+      <div class="scene" data-scene="hero">
+        <video class="bg" id="heroVid" muted playsinline loop autoplay preload="auto" poster="../media/house.webp" data-m="../media/hero-540.mp4" data-d="../media/hero-1080.mp4"></video>
+        <div class="shade-b"></div>
+        <div class="copy center">
+          <p class="eyebrow">Trusted experts in home &amp; business tech · Emerald Coast</p>
+          <h1>Custom technology<br><em>that fits your life.</em></h1>
+          <p class="lead">Security, smart home, entertainment and networking, designed for your space, from the first consultation through ongoing service.</p>
+          <div class="ctas"><button class="btn" data-drawer="consult">Free Consultation</button><button class="btn ghost" data-go="intro">Take the tour ↓</button></div>
+        </div>
+        <div class="scroll-cue"><span></span>Scroll to explore</div>
+      </div>
+
+      <!-- 1. intro / blueprint -->
+      <div class="scene" data-scene="intro">
+        <img class="bg kb" src="../media/house.webp" alt="" aria-hidden="true">
+        <div class="tint navy"></div>
+        <svg class="blueprint" viewBox="0 0 800 420" aria-hidden="true">
+          <g class="bp" fill="none" stroke="#7fd4ff" stroke-width="2">
+            <path pathLength="1" d="M60 380 H740"/>
+            <path pathLength="1" d="M120 380 V200 L260 110 L400 200 V380"/>
+            <path pathLength="1" d="M400 380 V170 L540 90 L700 170 V380"/>
+            <path pathLength="1" d="M160 380 V290 H220 V380 M300 250 H360 V310 H300 Z M450 230 H520 V300 H450 Z M580 230 H650 V300 H580 Z M520 380 V320 H580 V380"/>
+            <path pathLength="1" d="M260 110 L262 60 M540 90 V40"/>
+          </g>
+          <g class="pins">
+            <g transform="translate(262,60)"><circle r="9"/><text x="16" y="5">Cameras</text></g>
+            <g transform="translate(160,290)"><circle r="9"/><text x="-120" y="5">Gate &amp; access</text></g>
+            <g transform="translate(330,280)"><circle r="9"/><text x="16" y="-12">Lighting</text></g>
+            <g transform="translate(485,265)"><circle r="9"/><text x="16" y="5">Shades</text></g>
+            <g transform="translate(540,40)"><circle r="9"/><text x="16" y="5">WiFi</text></g>
+            <g transform="translate(615,265)"><circle r="9"/><text x="16" y="5">Audio</text></g>
+            <g transform="translate(550,350)"><circle r="9"/><text x="16" y="5">EV</text></g>
+          </g>
+        </svg>
+        <div class="copy left">
+          <p class="eyebrow">One local team · start to finish</p>
+          <h2>Every system,<br>designed around your home.</h2>
+          <p class="lead">We walk your property, map every camera, light, shade and speaker, then install it all so it blends in and simply works.</p>
+        </div>
+      </div>
+
+      <!-- 2. surveillance -->
+      <div class="scene" data-scene="surveillance">
+        <img class="bg kb" src="../media/cam.webp" alt="" aria-hidden="true" style="object-position:50% 35%">
+        <div class="tint dark"></div>
+        <div class="hud cam-hud" aria-hidden="true">
+          <div class="rec"><i></i>REC</div>
+          <div class="ts" id="camTime">DRIVEWAY · 07:42:15 PM</div>
+          <div class="cross"></div>
+          <div class="track"><span>Person · 98%</span></div>
+          <div class="hud-corners"></div>
+        </div>
+        <div class="phone-alert" aria-hidden="true">
+          <img src="../media/logo.png" alt="">
+          <div><b>Motion detected</b><span>Front driveway · just now</span></div>
+        </div>
+        <div class="copy left">
+          <p class="eyebrow">01 · Surveillance</p>
+          <h2>Keep an eye on what matters, from anywhere.</h2>
+          <ul class="ticks"><li>HD day &amp; night vision</li><li>Motion alerts to your phone</li><li>Two-way audio &amp; cloud recording</li></ul>
+          <button class="more" data-service="surveillance">Explore surveillance →</button>
+        </div>
+      </div>
+
+      <!-- 3. access -->
+      <div class="scene" data-scene="access">
+        <img class="bg kb" src="../media/gate.webp" alt="" aria-hidden="true">
+        <div class="tint dark"></div>
+        <div class="card access-card" aria-hidden="true">
+          <div class="ac-top"><span>Front gate</span><b id="gateState">Locked</b></div>
+          <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="r-bg"/><circle cx="60" cy="60" r="52" class="r-fg" pathLength="1"/></svg><div class="lock" id="gateIcon">🔒</div></div>
+          <ul class="log"><li><b>Sarah</b> opened from phone · 5:42 PM</li><li><b>Pool service</b> key card · 2:10 PM</li><li><b>Delivery</b> guest code · 11:03 AM</li></ul>
+        </div>
+        <div class="copy left">
+          <p class="eyebrow">02 · Access control, gates &amp; fences</p>
+          <h2>Open the gate<br>from anywhere.</h2>
+          <p class="lead">Smart access for private homes, gated communities and commercial properties, with convenience, peace of mind and curb appeal.</p>
+          <button class="more" data-service="access">Explore access control →</button>
+        </div>
+      </div>
+
+      <!-- 4. lighting -->
+      <div class="scene" data-scene="lighting">
+        <img class="bg" id="lightBg" src="../media/tv.webp" alt="" aria-hidden="true" style="object-position:50% 60%">
+        <div class="tint warm"></div>
+        <figure class="framed keypad"><img src="../media/keypad.webp" alt="Brass smart lighting keypad"></figure>
+        <div class="card dimmer" aria-hidden="true">
+          <div class="dim-top"><span>Living room</span><b id="dimVal">0%</b></div>
+          <div class="dim-track"><div class="dim-fill" id="dimFill"></div><div class="dim-knob" id="dimKnob"></div></div>
+          <div class="scenes"><span class="on">Evening</span><span>Dinner</span><span>Movie</span><span>All off</span></div>
+        </div>
+        <div class="copy left">
+          <p class="eyebrow">03 · Smart lighting</p>
+          <h2>Set the mood<br>with a single touch.</h2>
+          <p class="lead">Dim, schedule and control every light from anywhere. Energy-efficient LEDs lower your bill and last for years.</p>
+          <button class="more" data-service="lighting">Explore smart lighting →</button>
+        </div>
+      </div>
+
+      <!-- 5. shades -->
+      <div class="scene" data-scene="shades">
+        <img class="bg" src="../media/beach.webp" alt="" aria-hidden="true" style="object-position:50% 40%">
+        <div class="shade-fabric" id="fabric"><div class="hem"></div></div>
+        <div class="tint soft"></div>
+        <figure class="framed shades-pic"><img src="../media/shades.webp" alt="Motorized roller shade with wall keypad"></figure>
+        <div class="copy left">
+          <p class="eyebrow">04 · Motorized shades &amp; drapery</p>
+          <h2>Gulf views on demand.<br>Privacy when you want it.</h2>
+          <p class="lead">Open and close with a tap, your voice or a schedule. Protect floors and furniture from the Florida sun and cut energy costs.</p>
+          <button class="more" data-service="shades">Explore shades →</button>
+        </div>
+      </div>
+
+      <!-- 6. josh.ai / AV -->
+      <div class="scene" data-scene="josh">
+        <img class="bg kb" src="../media/tv.webp" alt="" aria-hidden="true" style="object-position:50% 55%">
+        <div class="tint dark" id="joshTint"></div>
+        <div class="voice" aria-hidden="true">
+          <div class="bubble you" id="voiceYou">“Hey Josh, movie time.”</div>
+          <div class="bubble josh" id="voiceJosh">Dimming lights, closing shades and turning on the TV. Enjoy the show!</div>
+          <div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="copy left">
+          <p class="eyebrow">05 · Josh.ai · TV &amp; audio</p>
+          <h2>Your whole home,<br>one voice away.</h2>
+          <p class="lead">Lights, shades, music and movies, all from one luxury interface. Feel the Dolby surround in our showroom.</p>
+          <button class="more" data-service="josh">Explore Josh.ai →</button>
+        </div>
+      </div>
+
+      <!-- 7. wifi -->
+      <div class="scene" data-scene="wifi">
+        <img class="bg" src="../media/wifi.webp" alt="" aria-hidden="true">
+        <div class="tint navy-soft"></div>
+        <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="card speed" aria-hidden="true">
+          <div class="sp-num"><b id="speedVal">0</b><span>Mbps</span></div>
+          <div class="sp-row"><span>Devices online</span><b id="devVal">0</b></div>
+          <div class="sp-row"><span>Dead zones</span><b>0</b></div>
+        </div>
+        <div class="copy left">
+          <p class="eyebrow">06 · WiFi &amp; fiber</p>
+          <h2>Strong signal.<br>Every room. Every dock.</h2>
+          <p class="lead">Fast, secure networks built on structured cabling and fiber, organized and ready for whatever comes next.</p>
+          <button class="more" data-service="wifi">Explore networking →</button>
+        </div>
+      </div>
+
+      <!-- 8. ev -->
+      <div class="scene" data-scene="ev">
+        <img class="bg kb" src="../media/ev.webp" alt="" aria-hidden="true" style="object-position:70% 50%">
+        <div class="tint dark"></div>
+        <div class="card battery" aria-hidden="true">
+          <div class="bat"><div class="bat-fill" id="batFill"></div><span id="batVal">18%</span></div>
+          <div class="bat-row"><span>Charging at home</span><b>Level 2</b></div>
+        </div>
+        <div class="copy left">
+          <p class="eyebrow">07 · Hybrid &amp; EV chargers</p>
+          <h2>Charge where<br>you park.</h2>
+          <p class="lead">Fast, safe charging at home or at work. We handle it start to finish, including the electrical setup.</p>
+          <button class="more" data-service="ev">Explore EV chargers →</button>
+        </div>
+      </div>
+
+      <!-- 9. outdoor -->
+      <div class="scene" data-scene="outdoor">
+        <img class="bg" src="../media/crew.webp" alt="" aria-hidden="true">
+        <div class="tint dusk"></div>
+        <figure class="framed outdoor-pic"><img src="../media/outdoor.webp" alt="Covered outdoor kitchen with grill"></figure>
+        <div class="notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i><i>♫</i></div>
+        <div class="copy left">
+          <p class="eyebrow">08 · Outdoor living, landscape audio &amp; lighting</p>
+          <h2>Made for Emerald Coast evenings.</h2>
+          <p class="lead">Outdoor kitchens, fire pits, weatherproof TVs, landscape lighting and music that carries across the yard.</p>
+          <button class="more" data-service="outdoor">Explore outdoor living →</button>
+        </div>
+      </div>
+
+      <!-- 10. proof -->
+      <div class="scene" data-scene="proof">
+        <img class="bg" src="../media/house.webp" alt="" aria-hidden="true">
+        <div class="tint navy"></div>
+        <div class="copy center proof">
+          <p class="eyebrow">Recent projects across the Emerald Coast</p>
+          <h2>Trusted from Rosemary Beach<br>to the airport.</h2>
+          <div class="stats"><div><b>2009</b><span>Family owned since</span></div><div><b>12+</b><span>Smart systems</span></div><div><b>1</b><span>Local team, start to finish</span></div></div>
+          <div class="marquee" id="marquee"><div class="mq-track"></div></div>
+          <a class="live" href="https://sowal.com/beachcam" target="_blank" rel="noopener"><i></i> See our cameras live on the beach · SoWal.com</a>
+        </div>
+      </div>
+
+      <!-- 11. finale -->
+      <div class="scene" data-scene="finale">
+        <img class="bg kb" src="../media/consult.webp" alt="" aria-hidden="true">
+        <div class="tint finale"></div>
+        <div class="copy center">
+          <p class="eyebrow">Free consultation · Santa Rosa Beach showroom</p>
+          <h2>Ready to design<br>your system?</h2>
+          <p class="lead">We will walk your property, talk through your goals and map out a plan.</p>
+          <div class="ctas"><button class="btn" data-drawer="consult">Book a Free Consultation</button><a class="btn ghost" href="tel:8502786226">Call 850.278.6226</a></div>
+          <p class="fine">Family owned since 2009 · Custom-designed, never off-the-shelf · One local team, start to finish</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<aside class="rail" id="rail" aria-label="Chapters"></aside>
+<div class="progress"><i id="progBar"></i></div>
+
+<div class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="dr-back" data-close></div>
+  <div class="dr-panel"><button class="dr-x" data-close aria-label="Close">×</button><div class="dr-body" id="drBody"></div></div>
+</div>
+
+<div class="concept">Concept preview</div>
+
+<script src="../shared/data.js?v=1"></script>
+<script src="film.js?v=1"></script>
+</body>
+</html>
